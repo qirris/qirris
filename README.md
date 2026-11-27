@@ -1,30 +1,36 @@
 <!--
   Profile README para github.com/qirris
   Repo especial: qirris/qirris → este archivo como README.md
+  Assets animados: ./assets/*.svg (SMIL — funcionan vía <img> en GitHub)
 -->
 
 <div align="center">
 
-```text
-     ✦  ·    ·  ✦       ·     ✦
-   ·     ╭──────────────╮    ·
-  ✦      │   Q I R R I S │      ✦
-   ·     ╰──────────────╯   ·
-     ·    code · craft · ✨    ·
-```
+  <img src="./assets/banner.svg" alt="qirris — code · craft · edge" width="100%" />
 
-# Hola, soy **qirris**
+  <br/><br/>
 
-### Desarrollador que une código limpio con un toque de magia
+  <!-- Frases rotativas (servicio tipográfico; el banner SVG es el título principal) -->
+  <a href="https://github.com/qirris">
+    <img
+      src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=500&size=22&duration=3200&pause=1200&color=C4B5FD&center=true&vCenter=true&multiline=true&repeat=true&width=640&height=70&lines=Hola%2C+soy+qirris;C%C3%B3digo+limpio+%C2%B7+toque+de+magia;Del+edge+al+producto+real"
+      alt="Hola, soy qirris"
+    />
+  </a>
 
-*Construyo herramientas reales: del móvil al escritorio, de la cita al prompt.*
+  <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-qirris-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/qirris)
-[![Profile views](https://komarev.com/ghpvc/?username=qirris&style=for-the-badge&color=6c5ce7)](https://github.com/qirris)
+  *Construyo herramientas reales: del móvil al escritorio, de la cita al prompt.*
+
+  <br/><br/>
+
+  [![GitHub](https://img.shields.io/badge/GitHub-qirris-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/qirris)
+  [![Profile views](https://komarev.com/ghpvc/?username=qirris&style=for-the-badge&color=6c5ce7)](https://github.com/qirris)
+
+  <br/>
+  <img src="./assets/divider.svg" alt="" width="420" />
 
 </div>
-
----
 
 ## ✦ Sobre mí
 
@@ -38,7 +44,9 @@ Me muevo entre **TypeScript**, **Cloudflare** y un poco de **Unity**, siempre co
 - 💡 Enfoque: productos útiles, código claro, cero rodeos
 - 📍 Andalucía · España
 
----
+<div align="center">
+  <img src="./assets/divider.svg" alt="" width="420" />
+</div>
 
 ## ✦ Hechizos del stack
 
@@ -69,7 +77,9 @@ Me muevo entre **TypeScript**, **Cloudflare** y un poco de **Unity**, siempre co
 ![WhatsApp](https://img.shields.io/badge/WhatsApp%20API-25D366?style=flat-square&logo=whatsapp&logoColor=white)
 ![IA](https://img.shields.io/badge/IA%20asistida-6C5CE7?style=flat-square&logo=openai&logoColor=white)
 
----
+<div align="center">
+  <img src="./assets/divider.svg" alt="" width="420" />
+</div>
 
 ## ✦ Proyectos destacados
 
@@ -137,7 +147,9 @@ Convierte peticiones desordenadas en prompts profesionales en español — sin c
 
 </details>
 
----
+<div align="center">
+  <img src="./assets/divider.svg" alt="" width="420" />
+</div>
 
 ## ✦ Mapa de actividad
 
@@ -153,7 +165,9 @@ Convierte peticiones desordenadas en prompts profesionales en español — sin c
 
 > La serpiente de contribuciones necesita el workflow de [github-readme-snake](https://github.com/Platane/snk) en el repo `qirris/qirris`. Si aún no está configurado, puedes ocultar esa línea o sustituirla por un trophy / streak badge.
 
----
+<div align="center">
+  <img src="./assets/divider.svg" alt="" width="420" />
+</div>
 
 ## ✦ Conecta
 
@@ -165,6 +179,9 @@ Convierte peticiones desordenadas en prompts profesionales en español — sin c
 <!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-qirris-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/TU_USER) -->
 <!-- [![Portfolio](https://img.shields.io/badge/Web-portfolio-6C5CE7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://TU_DOMINIO) -->
 
-<p align="center">
-  <i>✦ Hecho con intención · desplegado en el edge · firmado por qirris ✦</i>
-</p>
+<div align="center">
+
+  <br/>
+  <img src="./assets/sigil.svg" alt="Firmado en el edge" width="200" />
+
+</div>
