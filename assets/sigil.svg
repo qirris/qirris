@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="80" viewBox="0 0 200 80" role="img" aria-label="Firmado en el edge">
+  <defs>
+    <linearGradient id="s" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- hex mark -->
+  <g transform="translate(28,16)">
+    <polygon
+      points="24,0 42,10.5 42,31.5 24,42 6,31.5 6,10.5"
+      fill="none"
+      stroke="url(#s)"
+      stroke-width="2"
+    >
+      <animate attributeName="stroke-opacity" values="0.55;1;0.55" dur="3.2s" repeatCount="indefinite"/>
+    </polygon>
+    <circle cx="24" cy="21" r="4" fill="#60A5FA">
+      <animate attributeName="r" values="3.5;5;3.5" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <text x="86" y="34" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600" fill="#93C5FD" letter-spacing="1.5">
+    qirris
+  </text>
+  <text x="86" y="52" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10" fill="#64748B" letter-spacing="1">
+    firmado en el edge
+  </text>
+</svg>
