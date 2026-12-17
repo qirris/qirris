@@ -6,8 +6,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nodejs,cloudflare,java,cs,unity&amp;theme=dark" />
-    <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,cloudflare,java,cs,unity&amp;theme=light" width="408" alt="TypeScript, JavaScript, React, Node.js, Cloudflare, Java, C# y Unity" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnodejs%2Ccloudflare%2Cjava%2Ccs%2Cunity&amp;theme=dark" />
+    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnodejs%2Ccloudflare%2Cjava%2Ccs%2Cunity&amp;theme=light" width="408" alt="TypeScript, JavaScript, React, Node.js, Cloudflare, Java, C# y Unity" />
   </picture>
 </p>
 
@@ -19,8 +19,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=qirris&amp;locale=es&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=79C0FF&amp;text_color=E6EDF3&amp;card_width=320&amp;show_icons=true&amp;hide_rank=true&amp;hide=stars,contribs&amp;icon_color=58A6FF" />
-    <img src="https://github-readme-stats.vercel.app/api?username=qirris&amp;locale=es&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=0969DA&amp;text_color=1F2328&amp;card_width=320&amp;show_icons=true&amp;hide_rank=true&amp;hide=stars,contribs&amp;icon_color=0969DA" width="310" alt="Estadísticas de actividad de qirris en GitHub" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=qirris&amp;locale=es&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=79C0FF&amp;text_color=E6EDF3&amp;card_width=320&amp;show_icons=true&amp;hide_rank=true&amp;hide=stars&amp;icon_color=58A6FF" />
+    <img src="https://github-readme-stats.vercel.app/api?username=qirris&amp;locale=es&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=0969DA&amp;text_color=1F2328&amp;card_width=320&amp;show_icons=true&amp;hide_rank=true&amp;hide=stars&amp;icon_color=0969DA" width="310" alt="Estadísticas de actividad de qirris en GitHub" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=qirris&amp;locale=es&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=79C0FF&amp;text_color=E6EDF3&amp;card_width=320&amp;layout=compact&amp;langs_count=6" />
