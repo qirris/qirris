@@ -1,6 +1,6 @@
-<h1 align="center">qirris</h1>
+<h1 align="center">Zakaria Qirris Bendama</h1>
 
-<p align="center"><strong>Aplicaciones web, automatización y herramientas con IA</strong></p>
+<p align="center"><strong>Estudiante de 2.º de DAM · Desarrollo web y automatización</strong></p>
 
 <h2 align="center">Tecnologías</h2>
 
@@ -11,8 +11,10 @@
   </picture>
 </p>
 
+<h2 align="center">Contacto</h2>
+
 <p align="center">
-  <a href="#proyectos">Proyectos destacados</a> · <a href="https://github.com/qirris?tab=repositories">Todos los repositorios</a>
+  <a href="https://github.com/qirris?tab=repositories">GitHub</a> · <a href="mailto:qirris.zakaria66@gmail.com">qirris.zakaria66@gmail.com</a>
 </p>
 
 <h2 align="center">Actividad en GitHub</h2>
@@ -39,6 +41,6 @@
 
 ## Sobre mí
 
-Desarrollo desde Andalucía. Me gusta crear herramientas a partir de problemas que conozco de cerca. Puente nació porque quería dejar de depender de varios servicios para mover archivos, y SalvaTuCurso a partir de una conversación en clase sobre las faltas.
+Me gusta construir herramientas que pueda probar en mi día a día. Empecé Puente porque quería pasar archivos entre mis dispositivos de forma más privada y SalvaTuCurso a raíz de una conversación en clase sobre las faltas.
 
-También hago [prácticas de Java](https://github.com/qirris/Relevos) y [experimentos con Unity](https://github.com/qirris/PixelMetroid).
+Además de mis proyectos web, practico [concurrencia en Java](https://github.com/qirris/Relevos) y hago [prototipos en Unity](https://github.com/qirris/PixelMetroid).
