@@ -1,193 +1,44 @@
-<!--
-  Profile README — github.com/qirris
-  Repo especial: qirris/qirris → este archivo como README.md
-  Assets: ./assets/*.svg (SMIL — funcionan vía <img> en GitHub)
--->
+<h1 align="center">qirris</h1>
 
-<div align="center">
+<p align="center"><strong>Aplicaciones web, automatización y herramientas con IA</strong></p>
 
-  <img src="./assets/banner.svg" alt="qirris — code · craft · edge" width="100%" />
+<h2 align="center">Tecnologías</h2>
 
-  <br/><br/>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nodejs,cloudflare,java,cs,unity&amp;theme=dark" />
+    <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,cloudflare,java,cs,unity&amp;theme=light" width="408" alt="TypeScript, JavaScript, React, Node.js, Cloudflare, Java, C# y Unity" />
+  </picture>
+</p>
 
-  <a href="https://github.com/qirris">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=500&size=22&duration=3200&pause=1200&color=60A5FA&center=true&vCenter=true&multiline=true&repeat=true&width=640&height=70&lines=Hola%2C+soy+qirris;C%C3%B3digo+limpio+%C2%B7+toque+de+magia;Del+edge+al+producto+real"
-      alt="Hola, soy qirris"
-    />
-  </a>
+<p align="center">
+  <a href="#proyectos">Proyectos destacados</a> · <a href="https://github.com/qirris?tab=repositories">Todos los repositorios</a>
+</p>
 
-  <br/>
+<h2 align="center">Actividad en GitHub</h2>
 
-  <em>Construyo herramientas reales: del móvil al escritorio, de la cita al prompt.</em>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=qirris&amp;locale=es&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=79C0FF&amp;text_color=E6EDF3&amp;card_width=320&amp;show_icons=true&amp;hide_rank=true&amp;hide=stars,contribs&amp;icon_color=58A6FF" />
+    <img src="https://github-readme-stats.vercel.app/api?username=qirris&amp;locale=es&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=0969DA&amp;text_color=1F2328&amp;card_width=320&amp;show_icons=true&amp;hide_rank=true&amp;hide=stars,contribs&amp;icon_color=0969DA" width="310" alt="Estadísticas de actividad de qirris en GitHub" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=qirris&amp;locale=es&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=79C0FF&amp;text_color=E6EDF3&amp;card_width=320&amp;layout=compact&amp;langs_count=6" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=qirris&amp;locale=es&amp;hide_border=true&amp;bg_color=00000000&amp;title_color=0969DA&amp;text_color=1F2328&amp;card_width=320&amp;layout=compact&amp;langs_count=6" width="310" alt="Lenguajes más usados en los repositorios públicos de qirris" />
+  </picture>
+</p>
 
-  <br/><br/>
+## Proyectos
 
-  <a href="https://github.com/qirris">
-    <img src="https://img.shields.io/badge/GitHub-qirris-0B1220?style=for-the-badge&logo=github&logoColor=60A5FA" alt="GitHub qirris" />
-  </a>
-  <a href="https://github.com/qirris">
-    <img src="https://komarev.com/ghpvc/?username=qirris&style=for-the-badge&color=2563eb&label=Profile+views" alt="Profile views" />
-  </a>
-
-  <br/>
-  <img src="./assets/divider.svg" alt="" width="420" />
-
-</div>
+| Proyecto | Qué hace | Tecnologías |
+| --- | --- | --- |
+| [**Puente**](https://github.com/qirris/puente) | Bandeja privada para pasar enlaces, notas, fotos y archivos del móvil al ordenador. | React · TypeScript · Workers · D1 |
+| [**CitaSalón**](https://github.com/qirris/citasalon) | Bot de reservas por WhatsApp con agenda y disponibilidad por profesional. En pruebas. | TypeScript · Workers · D1 |
+| [**SalvaTuCurso**](https://github.com/qirris/salvatucurso) · [Abrir app](https://salvatucurso.qirris.workers.dev) | Horario, exámenes, tareas y seguimiento de faltas para estudiantes de Andalucía. | JavaScript · PWA |
+| [**Sin Rodeos**](https://github.com/qirris/SinRodeos) | Ordena peticiones y las convierte en prompts claros en español, conservando lo pedido. | JavaScript · Node.js |
 
 ## Sobre mí
 
-Me gusta transformar ideas en productos que **funcionan de verdad**: PWAs, APIs en el edge y utilidades con IA.  
-Me muevo entre **TypeScript**, **Cloudflare** y un poco de **Unity**, siempre con la mirada puesta en lo práctico y lo elegante.
+Desarrollo desde Andalucía. Me gusta crear herramientas a partir de problemas que conozco de cerca. Puente nació porque quería dejar de depender de varios servicios para mover archivos, y SalvaTuCurso a partir de una conversación en clase sobre las faltas.
 
-> *«El mejor hechizo es el que resuelve un problema sin que el usuario note la magia.»*
-
-- **Ahora:** proyectos en el edge (Workers + D1) y herramientas personales
-- **Aprendiendo:** arquitectura serverless, DX y experiencias multiplataforma
-- **Enfoque:** productos útiles, código claro, cero rodeos
-- **Ubicación:** Andalucía · España
-
-<div align="center">
-  <img src="./assets/divider.svg" alt="" width="420" />
-</div>
-
-## Stack
-
-### Lenguajes & runtime
-
-![TypeScript](https://img.shields.io/badge/TypeScript-2563EB?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-1D4ED8?style=flat-square&logo=javascript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-1E40AF?style=flat-square&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-2563EB?style=flat-square&logo=csharp&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-3B82F6?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-60A5FA?style=flat-square&logo=css3&logoColor=white)
-
-### Frontend & apps
-
-![React](https://img.shields.io/badge/React-0B1220?style=flat-square&logo=react&logoColor=60A5FA)
-![PWA](https://img.shields.io/badge/PWA-2563EB?style=flat-square&logo=pwa&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-1E3A8A?style=flat-square&logo=unity&logoColor=white)
-
-### Edge & nube
-
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-2563EB?style=flat-square&logo=cloudflare&logoColor=white)
-![D1](https://img.shields.io/badge/Cloudflare%20D1-1D4ED8?style=flat-square&logo=cloudflareworkers&logoColor=white)
-![Workers KV](https://img.shields.io/badge/Workers%20KV-3B82F6?style=flat-square&logo=cloudflare&logoColor=white)
-
-### Herramientas
-
-![Git](https://img.shields.io/badge/Git-1E40AF?style=flat-square&logo=git&logoColor=white)
-![WhatsApp](https://img.shields.io/badge/WhatsApp%20API-2563EB?style=flat-square&logo=whatsapp&logoColor=white)
-![IA](https://img.shields.io/badge/IA%20asistida-60A5FA?style=flat-square&logo=openai&logoColor=0B1220)
-
-<div align="center">
-  <img src="./assets/divider.svg" alt="" width="420" />
-</div>
-
-## Proyectos destacados
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [puente](https://github.com/qirris/puente)
-**Bandeja privada móvil ↔ PC**
-
-Envía enlaces, notas, fotos y archivos entre dispositivos. Stack en el edge: React + Cloudflare Workers, D1 y KV.
-
-[![Live](https://img.shields.io/badge/demo-puente--api.qirris.workers.dev-2563EB?style=flat-square)](https://puente-api.qirris.workers.dev)
-
-`TypeScript` `React` `Workers` `D1`
-
-</td>
-<td width="50%" valign="top">
-
-### [citasalon](https://github.com/qirris/citasalon)
-**Citas por WhatsApp para salones**
-
-Gestión de citas pensada para peluquerías: flujo por WhatsApp sobre Cloudflare Workers y D1.
-
-`TypeScript` `Workers` `D1` `WhatsApp`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [salvatucurso](https://github.com/qirris/salvatucurso)
-**PWA de faltas y evaluación**
-
-Control de faltas y evaluación continua orientado al contexto educativo de Andalucía.
-
-`JavaScript` `PWA` `HTML` `CSS`
-
-</td>
-<td width="50%" valign="top">
-
-### [SinRodeos](https://github.com/qirris/SinRodeos)
-**Prompts claros, sin ruido**
-
-Convierte peticiones desordenadas en prompts profesionales en español — sin cambiar lo pedido.
-
-`JavaScript` `IA` `productividad`
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>Más en el taller</b></summary>
-
-<br/>
-
-| Repo | Qué es |
-|------|--------|
-| [**2D**](https://github.com/qirris/2D) | Experimentos Unity 2D · ShaderLab / C# / HLSL |
-| [ComunicacionProcesosConParametros](https://github.com/qirris/ComunicacionProcesosConParametros) | Práctica Java · comunicación entre procesos |
-| [FicherosAccesoAleatorio](https://github.com/qirris/FicherosAccesoAleatorio) | Práctica Java · ficheros de acceso aleatorio |
-| [PSP01_TareaComunicacionProcesos](https://github.com/qirris/PSP01_TareaComunicacionProcesos) | Tarea PSP · procesos en Java |
-| [gitrepositorio_restaurante](https://github.com/qirris/gitrepositorio_restaurante) | Proyecto web de restaurante · HTML |
-
-</details>
-
-<div align="center">
-  <img src="./assets/divider.svg" alt="" width="420" />
-</div>
-
-## Actividad
-
-<div align="center">
-
-<img
-  src="https://github-readme-stats.vercel.app/api?username=qirris&show_icons=true&theme=transparent&hide_border=true&bg_color=0B1220&title_color=60A5FA&icon_color=3B82F6&text_color=E2E8F0&ring_color=2563EB"
-  alt="GitHub stats de qirris"
-/>
-
-<img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=qirris&layout=compact&theme=transparent&hide_border=true&bg_color=0B1220&title_color=60A5FA&text_color=E2E8F0"
-  alt="Lenguajes más usados"
-/>
-
-</div>
-
-<div align="center">
-  <img src="./assets/divider.svg" alt="" width="420" />
-</div>
-
-## Conecta
-
-¿Una idea, una colaboración o solo un saludo? El portal está abierto.
-
-[![GitHub](https://img.shields.io/badge/GitHub-@qirris-0B1220?style=for-the-badge&logo=github&logoColor=60A5FA)](https://github.com/qirris)
-
-<!-- Sustituye cuando tengas los datos -->
-<!-- [![Email](https://img.shields.io/badge/Email-tu@email.com-2563EB?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu@email.com) -->
-<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-qirris-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/TU_USER) -->
-<!-- [![Portfolio](https://img.shields.io/badge/Web-portfolio-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://TU_DOMINIO) -->
-
-<div align="center">
-
-  <br/>
-  <img src="./assets/sigil.svg" alt="Firmado en el edge" width="200" />
-
-</div>
+También hago [prácticas de Java](https://github.com/qirris/Relevos) y [experimentos con Unity](https://github.com/qirris/PixelMetroid).
